@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel" aria-label="Snake game">
+        <header class="panel-header">
+          <div>
+            <p class="eyebrow">Classic Snake</p>
+            <h1>Minimal arcade loop</h1>
+          </div>
+          <div class="score-card" aria-live="polite">
+            <span class="label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <p class="status-line" id="status">Ready. Use arrow keys or WASD.</p>
+
+        <div
+          class="board"
+          id="board"
+          role="grid"
+          aria-label="Snake game board"
+        ></div>
+
+        <div class="actions">
+          <button type="button" class="action-button" id="pause-button">
+            Pause
+          </button>
+          <button type="button" class="action-button secondary" id="restart-button">
+            Restart
+          </button>
+        </div>
+
+        <div class="touch-controls" aria-label="Touch controls">
+          <button type="button" class="control-button spacer" aria-hidden="true" tabindex="-1"></button>
+          <button type="button" class="control-button" data-direction="up" aria-label="Move up">
+            Up
+          </button>
+          <button type="button" class="control-button spacer" aria-hidden="true" tabindex="-1"></button>
+
+          <button type="button" class="control-button" data-direction="left" aria-label="Move left">
+            Left
+          </button>
+          <button type="button" class="control-button control-button--pause" id="touch-pause">
+            Pause
+          </button>
+          <button type="button" class="control-button" data-direction="right" aria-label="Move right">
+            Right
+          </button>
+
+          <button type="button" class="control-button spacer" aria-hidden="true" tabindex="-1"></button>
+          <button type="button" class="control-button" data-direction="down" aria-label="Move down">
+            Down
+          </button>
+          <button type="button" class="control-button control-button--restart" id="touch-restart">
+            Restart
+          </button>
+        </div>
+
+        <p class="help-text">
+          Controls: Arrow keys or WASD to steer, <kbd>P</kbd> to pause, Restart to reset.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
